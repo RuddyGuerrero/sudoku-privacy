@@ -1,6 +1,6 @@
 # Sudoku — Privacy Policy
 
-*Last updated: November 28, 2026*
+*Last updated: November 30, 2026*
 
 Sudoku is a free game made by Ruddy Guerrero Alvarez.
 
@@ -8,6 +8,7 @@ Sudoku is a free game made by Ruddy Guerrero Alvarez.
 
 - The app has no account, no ads, no analytics and no tracking.
 - Your games, statistics and settings are saved only on your device. They are deleted when you uninstall the app.
+- If you choose a photo as your avatar, the app keeps a small copy of it on your device only. It is deleted when you pick a number instead or uninstall the app.
 - The app does not use the internet.
 - When you share a picture of your board, the app opens your phone's share menu. Nothing is sent unless you choose an app to send it with, and then that app's privacy policy applies.
 
@@ -19,7 +20,7 @@ Questions: rguerreroapps@gmail.com
 
 # Sudoku — Política de privacidad
 
-*Última actualización: 28 de noviembre de 2026*
+*Última actualización: 30 de noviembre de 2026*
 
 Sudoku es un juego gratuito creado por Ruddy Guerrero Alvarez.
 
@@ -27,6 +28,7 @@ Sudoku es un juego gratuito creado por Ruddy Guerrero Alvarez.
 
 - La app no tiene cuentas, anuncios, analíticas ni seguimiento.
 - Tus partidas, estadísticas y ajustes se guardan solo en tu dispositivo. Se borran al desinstalar la app.
+- Si eliges una foto como avatar, la app guarda una copia pequeña solo en tu dispositivo. Se borra al elegir un número en su lugar o al desinstalar la app.
 - La app no usa internet.
 - Cuando compartes una imagen de tu tablero, la app abre el menú de compartir de tu móvil. No se envía nada salvo que elijas una app para enviarla, y entonces se aplica la política de privacidad de esa app.
 
